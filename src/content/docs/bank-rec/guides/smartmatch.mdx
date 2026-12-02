@@ -50,9 +50,16 @@ Every SmartMatch decision Otto makes, whether or not he reconciles the transacti
 
 ### Is SmartMatch available for all my clients?
 
-Otto will perform better with more data but requires a minimum of 100 bill or invoice reconciliation examples to be trained. A reconciliation in this case is a bill or sales invoice that has been reconciled against a bank transaction.
+Otto will perform better with more data, but he needs at least 100 reconciliations he can learn from before he can be trained. These are bill, invoice and transfer reconciliations from your client's Xero account, plus the feedback you've given in the portal.
 
-Any clients that don't have enough examples will still be able to use bank rule reconciliations, and we'll check after each of Otto's reconciliation runs to see if that client now has enough data to train with. As soon as they hit the magic 100 examples, we'll train Otto, and he'll start to use SmartMatch.
+Not every past reconciliation counts. For example, Otto can't learn from:
+
+- A bill or invoice dated after the bank transaction it was reconciled with, such as a bill entered with the date it arrived after it had already been paid. He doesn't consider these when reconciling either: see [what Otto skips](/bank-rec/guides/what-can-be-reconciled/#what-otto-skips)
+- Expense claims
+
+So a client can have far more reconciliations in Xero than Otto can learn from. Each client's [details page](/bank-rec/portal/clients/#details) shows how many training examples it has.
+
+Any clients that don't have enough examples will still be able to use bank rule reconciliations, and we'll check after each of Otto's reconciliation runs to see if that client now has enough data to train with. As soon as they do, we'll train Otto, and he'll start to use SmartMatch.
 
 <Aside type="tip" title="Related pages">
 
