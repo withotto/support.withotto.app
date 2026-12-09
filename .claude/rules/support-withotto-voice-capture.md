@@ -12,6 +12,8 @@ Writing guidance specific to Otto Capture support docs. Load alongside `.claude/
 
 Support pages are written for practice staff, including the pages that describe client-facing features. `client-submission-page.mdx` is correct to talk about the review queue, the organisation prefix, and admin-only actions: the reader is the practice, and the page is telling them how to run a feature their clients use.
 
+**The one exception is the Otto Capture app section, `src/content/docs/capture/app/`.** Its pages are for the person at a client's business who uses the app: its app store listings link there as the support page. Write them in the client register throughout: "your accountant", never "the practice" or "your organisation"; no Capture vocabulary (review queue, publish, document statuses other than the labels the app shows); no Otto persona, since the reader has never heard of him. The practice's own page for the app is `capture/getting-started/client-app.mdx`, in the usual register. Where the iPhone and Android apps differ, the steps go in Starlight tabs synced under the `phone` key, and phone screenshots go through `PhoneScreenshot`, so a reader who picks a phone once sees only that phone's steps on every page.
+
 Two narrower things do need the plain register.
 
 **The copy a client actually reads.** The submission page itself and the WhatsApp replies live in the product repo, not here. Where a support page quotes or specifies that copy, hold it to the client register: no nominal codes, no document statuses, no platform vocabulary, no mention of publishing. Describe what happens to their photo in the words they would use.
