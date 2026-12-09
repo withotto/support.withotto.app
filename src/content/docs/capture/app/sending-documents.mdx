@@ -4,6 +4,8 @@ description: Scan receipts, or send photos and PDFs, to your accountant from the
 ---
 
 import AppAvailabilityNote from "@components/AppAvailabilityNote.astro";
+import PhoneScreenshot from "@components/PhoneScreenshot.astro";
+import iphoneDocuments from "@assets/capture/app/sending-documents/iphone-documents.png";
 
 <AppAvailabilityNote />
 
@@ -24,6 +26,12 @@ Before sending a photo, the app removes the location your iPhone saved in it. A 
 With no internet connection, documents wait on your iPhone and send once it's back online. The app sends while it's open, so if you close it first, they send the next time you open it.
 
 ## What each status means
+
+<PhoneScreenshot
+  iphone={iphoneDocuments}
+  iphoneAlt="The app's Documents list for a bakery sending to its accountants, with documents marked Sending, With the accountants' name, and Recorded in Xero"
+  label="Documents list"
+/>
 
 Where the table says _your accountant_, the app shows the name of their business.
 
