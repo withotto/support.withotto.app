@@ -4,10 +4,18 @@ description: Sign out of the Otto Capture app, or delete your name and sign-in, 
 ---
 
 import AppAvailabilityNote from "@components/AppAvailabilityNote.astro";
+import PhoneScreenshot from "@components/PhoneScreenshot.astro";
+import iphoneAccountMenu from "@assets/capture/app/your-details/iphone-account-menu.png";
 
 <AppAvailabilityNote />
 
 You can sign out of the Otto Capture app, or delete your details, from the **Account** menu: the person icon at the top right of your documents list. Whichever you choose, documents you've already sent stay with your accountant, because they're part of your business's records.
+
+<PhoneScreenshot
+  iphone={iphoneAccountMenu}
+  iphoneAlt="The Account menu open over the documents list, with Privacy policy, Sign out and Delete my details"
+  label="Account menu"
+/>
 
 ## Signing out
 
