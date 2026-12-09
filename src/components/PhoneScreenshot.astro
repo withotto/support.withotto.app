@@ -1,0 +1,59 @@
+---
+import { TabItem, Tabs } from "@astrojs/starlight/components";
+import ZoomableImage from "@components/ZoomableImage.astro";
+
+/**
+ * A screenshot of the Otto Capture app on a phone. Given only the iPhone
+ * image, it shows that. Given an Android image too, it shows the pair as
+ * iPhone and Android tabs, synced under the "phone" key with every other set
+ * of phone tabs: choosing Android once shows Android on every page, so a
+ * reader never has to read past the other phone's screens.
+ */
+interface Props {
+  iphone: ImageMetadata;
+  iphoneAlt: string;
+  android?: ImageMetadata;
+  androidAlt?: string;
+  /** Shown under the image. Say something the alt text doesn't. */
+  caption?: string;
+  /** Names the zoom button, in a few words. Needed when an alt is long. */
+  label?: string;
+}
+
+const { iphone, iphoneAlt, android, androidAlt, caption, label } = Astro.props;
+
+if (android && !androidAlt) {
+  throw new Error("PhoneScreenshot: an Android image needs its own alt text.");
+}
+---
+
+{android ? (
+  <Tabs syncKey="phone">
+    <TabItem label="iPhone">
+      <ZoomableImage
+        src={iphone}
+        alt={iphoneAlt}
+        caption={caption}
+        label={label}
+        phoneWidth
+      />
+    </TabItem>
+    <TabItem label="Android">
+      <ZoomableImage
+        src={android}
+        alt={androidAlt!}
+        caption={caption}
+        label={label}
+        phoneWidth
+      />
+    </TabItem>
+  </Tabs>
+) : (
+  <ZoomableImage
+    src={iphone}
+    alt={iphoneAlt}
+    caption={caption}
+    label={label}
+    phoneWidth
+  />
+)}
