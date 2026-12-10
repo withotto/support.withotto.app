@@ -4,11 +4,8 @@ description: Sign in to the Otto Capture app with the link or code from your acc
 ---
 
 import { Steps } from "@astrojs/starlight/components";
-import AppAvailabilityNote from "@components/AppAvailabilityNote.astro";
 import PhoneScreenshot from "@components/PhoneScreenshot.astro";
 import iphoneSignIn from "@assets/capture/app/signing-in/iphone-sign-in.png";
-
-<AppAvailabilityNote />
 
 To send documents from the Otto Capture app, you sign in with the link or code your accountant sent you, and your name. There's no password.
 
@@ -16,19 +13,21 @@ To send documents from the Otto Capture app, you sign in with the link or code y
 
 <Steps>
 
-1. Install Otto Capture from the App Store, if you haven't already.
+1. On your iPhone, tap the link your accountant sent you. If you already have the app, it opens with your code filled in, so go to step 3.
 
-2. Tap the link your accountant sent you. The app opens with your code filled in.
+2. If you don't have the app yet, a web page opens. Tap **Get the app**, which copies your code and opens the App Store. Once Otto Capture is installed, open it and tap **Paste**.
 
 3. Type your name and tap **Agree and sign in**.
 
 </Steps>
 
-If your accountant's link opens a web page instead of the app, the page shows your code. Copy it, open the app, and tap **Paste**.
+If your code doesn't paste, tap your accountant's link again. If a web page opens even though you have the app, tap **Already have the app? Open it**.
+
+If you open the link on a computer, scan the QR code on the page with your iPhone's camera, then follow the same steps.
 
 ## Signing in with a code
 
-If you were sent a code rather than a link, open the app and type it into **Code**. Then type your name and tap **Agree and sign in**.
+If you were sent a code rather than a link, download [Otto Capture on the App Store](https://apps.apple.com/app/id6841492888), open it, and type your code into **Code**. Then type your name and tap **Agree and sign in**.
 
 <PhoneScreenshot
   iphone={iphoneSignIn}
