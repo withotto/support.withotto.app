@@ -13,10 +13,20 @@ interface Props {
   phoneSrc?: ImageMetadata;
   phoneAlt?: string;
   phoneCaption?: string;
+  /** `src` is itself a phone screenshot: show it at phone width. */
+  phoneWidth?: boolean;
 }
 
-const { src, alt, caption, label, phoneSrc, phoneAlt, phoneCaption } =
-  Astro.props;
+const {
+  src,
+  alt,
+  caption,
+  label,
+  phoneSrc,
+  phoneAlt,
+  phoneCaption,
+  phoneWidth,
+} = Astro.props;
 
 // With no caption, the alt is shown under the image so every figure has a
 // line of text. That line repeats what a screen reader has already read from
@@ -134,11 +144,13 @@ const mobileCaption = figureCaption(phoneCaption ?? caption, phoneAlt ?? alt);
 
   /* A phone screenshot at its own width, rather than stretched to the column,
      and centred: left-aligned it sits under a centred caption looking adrift. */
-  .view-phone {
+  .view-phone,
+  .phone-width {
     text-align: center;
   }
 
-  .view-phone :global(img) {
+  .view-phone :global(img),
+  .phone-width :global(img) {
     max-width: min(320px, 100%);
   }
 
@@ -153,64 +165,58 @@ const mobileCaption = figureCaption(phoneCaption ?? caption, phoneAlt ?? alt);
 </style>
 
 <figure>
-  {
-    phoneSrc && (
-      <fieldset class="views">
-        <legend class="sr-only">Choose the view to show</legend>
-        <input
-          type="radio"
-          class="pick-desktop"
-          name={group}
-          id={`${group}-desktop`}
-          checked
-        />
-        <label for={`${group}-desktop`}>Desktop</label>
-        <input
-          type="radio"
-          class="pick-phone"
-          name={group}
-          id={`${group}-phone`}
-        />
-        <label for={`${group}-phone`}>Mobile</label>
-      </fieldset>
-    )
-  }
-  <div class="view-desktop">
+  {phoneSrc && (
+    <fieldset class="views">
+      <legend class="sr-only">Choose the view to show</legend>
+      <input
+        type="radio"
+        class="pick-desktop"
+        name={group}
+        id={`${group}-desktop`}
+        checked
+      />
+      <label for={`${group}-desktop`}>Desktop</label>
+      <input
+        type="radio"
+        class="pick-phone"
+        name={group}
+        id={`${group}-phone`}
+      />
+      <label for={`${group}-phone`}>Mobile</label>
+    </fieldset>
+  )}
+  <div class:list={["view-desktop", { "phone-width": phoneWidth }]}>
     <Zoom label={zoomLabel}>
       <Image src={src} alt={alt} />
     </Zoom>
   </div>
-  {
-    phoneSrc && (
-      <div class="view-phone">
-        <Zoom label={phoneZoomLabel}>
-          {/* Hidden until Mobile is picked, and a lazy image that is hidden
+  {phoneSrc && (
+    <div class="view-phone">
+      <Zoom label={phoneZoomLabel}>
+        {/* Hidden until Mobile is picked, and a lazy image that is hidden
               never loads, so the switch would show a blank frame. Eager with
               low priority fetches it up front, behind the visible images. */}
-          <Image
-            src={phoneSrc}
-            alt={phoneAlt ?? alt}
-            loading="eager"
-            fetchpriority="low"
-          />
-        </Zoom>
-      </div>
-    )
-  }
+        <Image
+          src={phoneSrc}
+          alt={phoneAlt ?? alt}
+          loading="eager"
+          fetchpriority="low"
+        />
+      </Zoom>
+    </div>
+  )}
   <figcaption>
     <span
       class="caption-desktop"
       aria-hidden={desktopCaption.isAlt ? "true" : undefined}
       set:text={desktopCaption.text}
     />
-    {
-      phoneSrc && (
-        <span
-          class="caption-phone"
-          aria-hidden={mobileCaption.isAlt ? "true" : undefined}
-          set:text={mobileCaption.text}
-        />
-      )
-    }
+    {phoneSrc && (
+      <span
+        class="caption-phone"
+        aria-hidden={mobileCaption.isAlt ? "true" : undefined}
+        set:text={mobileCaption.text}
+      />
+    )}
   </figcaption>
 </figure>

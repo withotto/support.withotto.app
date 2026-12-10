@@ -1,0 +1,53 @@
+---
+title: Signing in to the Otto Capture app
+description: Sign in to the Otto Capture app with the link or code from your accountant, and what to do if your access ends
+---
+
+import { Steps } from "@astrojs/starlight/components";
+import AppAvailabilityNote from "@components/AppAvailabilityNote.astro";
+import PhoneScreenshot from "@components/PhoneScreenshot.astro";
+import iphoneSignIn from "@assets/capture/app/signing-in/iphone-sign-in.png";
+
+<AppAvailabilityNote />
+
+To send documents from the Otto Capture app, you sign in with the link or code your accountant sent you, and your name. There's no password.
+
+## Signing in with a link
+
+<Steps>
+
+1. Install Otto Capture from the App Store, if you haven't already.
+
+2. Tap the link your accountant sent you. The app opens with your code filled in.
+
+3. Type your name and tap **Agree and sign in**.
+
+</Steps>
+
+If your accountant's link opens a web page instead of the app, the page shows your code. Copy it, open the app, and tap **Paste**.
+
+## Signing in with a code
+
+If you were sent a code rather than a link, open the app and type it into **Code**. Then type your name and tap **Agree and sign in**.
+
+<PhoneScreenshot
+  iphone={iphoneSignIn}
+  iphoneAlt="The app's sign-in screen, with a code and a name filled in, and the Agree and sign in button"
+  label="Sign-in screen"
+/>
+
+## What you're agreeing to
+
+Tapping **Agree and sign in** means you agree that the documents you send go to your accountant, and that a third-party AI service reads each one to extract its details. The [privacy policy](https://withotto.app/privacy-policy/) explains how your documents and details are handled.
+
+## Staying signed in
+
+You stay signed in until you sign out, or until your accountant ends your access.
+
+If the app asks you to sign in again, after you reinstall it or move to a new iPhone, use your link or code. If it doesn't work, ask your accountant for a new one. Documents you sent from your old iPhone stay with your accountant, but the app on your new one doesn't show them.
+
+## If your access ends
+
+Your accountant can remove you from the app, or turn the app off for your business. The app then tells you that you no longer have access, and stops sending. Documents it hadn't sent show **Not sent**.
+
+To carry on, ask your accountant for a new link, then tap **Sign in again**.

@@ -1,0 +1,46 @@
+---
+title: Client app
+description: Let a client's staff send receipts and bills to Otto Capture from an iPhone, signing in with a code you share
+---
+
+import AppAvailabilityNote from "@components/AppAvailabilityNote.astro";
+import ZoomableImage from "@components/ZoomableImage.astro";
+import clientAppPanel from "@assets/capture/getting-started/client-app/client-settings-client-app.png";
+
+<AppAvailabilityNote />
+
+The Otto Capture app lets the people who hold a client's receipts send them from an iPhone. They sign in with the client's code and their name, with no account to create, and each document arrives in that client's review queue.
+
+## Sharing the link
+
+Open the client's settings and go to **Client submission**. The **Client app** area holds the client's link and code. Send the link, or the code, to whoever sends the client's documents. Tapping the link on an iPhone with the app installed fills in the code for them. [The Otto Capture app](/capture/app/) is written for them, if they need help getting started.
+
+<ZoomableImage
+  src={clientAppPanel}
+  alt="The Client app area of a client's settings, with the link, its code, and two people listed under Signed in"
+  label="Client app settings"
+/>
+
+Anyone with the link or code can sign in to that client, so treat it like a key and share it directly with the people who need it.
+
+## Who's signed in
+
+Everyone signed in is listed under **Signed in**, with the name they typed and their device. Anyone in your organisation can see the list. The actions on it are admin-only.
+
+Documents they send arrive in the client's review queue like any other, showing **Sent from the app by** and the sender's name. They keep arriving while the client is disconnected from its accounting platform.
+
+Someone who signs in again on a new iPhone is listed twice. Remove the old entry.
+
+## Removing someone
+
+**Remove** takes one entry off the list, and can't be undone. Someone signed in on two iPhones has an entry for each, so remove every one of theirs. They can still sign in again with the client's current link or code, so if they have it, click **Rotate link** first, then **Remove** their entries. The other way round, they could sign back in between the two.
+
+Rotating gives the client a new link and code. Everyone already signed in stays signed in, so only people who sign in from now on need the new one.
+
+## Turning the app off
+
+**Turn off the client app** ends the link and signs out everyone on the list. Turning it back on creates a new link and code, and everyone signs in again with it. Documents already sent stay in Capture either way.
+
+## What your client sees
+
+The app shows the person the documents they've sent from it, each with a plain status such as **With** your organisation's name or **Recorded in Xero**. [What each status means](/capture/app/sending-documents/#what-each-status-means) lists them all.

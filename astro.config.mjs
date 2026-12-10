@@ -114,6 +114,31 @@ export default defineConfig({
                   label: "Client submission page",
                   slug: "capture/getting-started/client-submission-page",
                 },
+                {
+                  label: "Client app",
+                  slug: "capture/getting-started/client-app",
+                },
+              ],
+            },
+            {
+              label: "Otto Capture app",
+              items: [
+                {
+                  label: "Overview",
+                  slug: "capture/app",
+                },
+                {
+                  label: "Signing in",
+                  slug: "capture/app/signing-in",
+                },
+                {
+                  label: "Sending documents",
+                  slug: "capture/app/sending-documents",
+                },
+                {
+                  label: "Signing out and deleting your details",
+                  slug: "capture/app/your-details",
+                },
               ],
             },
             {
