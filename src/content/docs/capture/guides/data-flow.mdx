@@ -108,6 +108,8 @@ This page shows the data that moves between Otto Capture and your client's accou
 
 Capture reads the client's contacts, accounts or categories, tax rates, currencies, and organisation details such as base currency and tax registration, plus tracking categories on Xero and classes on QuickBooks Online. It reads them when you connect the client and whenever you refresh them, and uses them only to suggest and check values during extraction and review.
 
+When you publish a bill or purchase credit note, Capture also reads the contact's existing bills or credit notes, to [check for a duplicate](/capture/guides/reviewing/#other-copies-of-a-document).
+
 Opening the currency converter fetches a published exchange rate for the document's issue date from an external rates service. Only the two currency codes and the date are sent: no client, document, or organisation data.
 
 For [Missing receipts](/capture/missing-receipts/), Capture reads bank transactions differently on each platform:
@@ -121,7 +123,7 @@ When you publish a document, Capture creates a bill, sales invoice, or credit no
 
 ## What Capture does NOT modify
 
-Capture only reads reference data and creates new documents, contacts, and attachments. It does **not**:
+Capture only reads the data described above and creates new documents, contacts, and attachments. It does **not**:
 
 - Modify or delete existing bills, invoices, or contacts
 - Access payroll or employee data

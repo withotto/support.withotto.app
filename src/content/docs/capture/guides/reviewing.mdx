@@ -32,6 +32,8 @@ You can edit every field before publishing, and changes save as you go. The docu
 
 If Otto matched the wrong contact, choose another from the client's synced contacts, or create a new one if the supplier isn't there yet. A new contact is created in the accounting platform when you publish the document.
 
+If a bill has no due date, Capture may offer one under **Due date**. It does this when the contact's last three published bills were all due on the day they were issued, or all at the end of the following month.
+
 On Xero, you can also change the publish state for this document (see [Xero publish states](/capture/platforms/xero/#publish-states)). To change it for future documents, update the default in the [client configuration](/capture/getting-started/configuring-clients/) instead.
 
 ## Currency and conversion
@@ -93,7 +95,9 @@ The same document sometimes reaches Capture twice, such as an invoice and a rece
   label="Note about a copy"
 />
 
-Publishing a document that has a copy asks you to confirm first, and the document's timeline records the copies you were shown.
+The note doesn't stop you publishing.
+
+The same bill may also have been entered straight into the accounting platform. When you publish a bill or purchase credit note, Capture checks the platform for one with the same contact and number. If it finds one, it shows you and asks before publishing. If it can't complete the check, it publishes the document anyway and records that on the document's timeline. It doesn't check sales invoices or sales credit notes.
 
 This is separate from **Duplicate detected**, which catches the same file sent in twice before Otto reads it.
 
