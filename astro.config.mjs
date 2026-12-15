@@ -122,6 +122,7 @@ export default defineConfig({
             },
             {
               label: "Otto Capture app",
+              badge: "New",
               items: [
                 {
                   label: "Overview",
@@ -143,7 +144,6 @@ export default defineConfig({
             },
             {
               label: "Missing receipts",
-              badge: "New",
               items: [
                 {
                   label: "Overview",
