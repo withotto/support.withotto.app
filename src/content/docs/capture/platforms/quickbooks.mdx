@@ -45,15 +45,15 @@ Capture asks for access to the company's accounting data. It uses that access to
 
 ## Synced data
 
-| Data                  | Purpose                                                                                                           |
-| --------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| **Suppliers**         | Match the supplier on each document                                                                               |
-| **Customers**         | Not used on documents. Synced so Capture knows which names are already taken (see [Contacts](#contacts))          |
-| **Chart of accounts** | Fill the **Category** options on each line. System accounts such as accounts payable and VAT control are left out |
-| **VAT codes**         | Apply the correct VAT treatment to each line                                                                      |
-| **Currencies**        | Set the document currency. With multi-currency off, only the home currency is available                           |
-| **Classes**           | Assign a class to each line, where the company tracks classes on each line (see [Classes](#classes))              |
-| **Company details**   | Home currency, whether the company charges VAT, and its country                                                   |
+| Data                  | Purpose                                                                                                                                                                                                              |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Suppliers**         | Match the supplier on each document                                                                                                                                                                                  |
+| **Customers**         | Not used on documents. Synced so Capture knows which names are already taken (see [Contacts](#contacts))                                                                                                             |
+| **Chart of accounts** | Fill the **Category** options on each line. System accounts such as accounts payable and VAT control are left out. Also lists the accounts to choose from in a [Missing receipts](/capture/missing-receipts/) import |
+| **VAT codes**         | Apply the correct VAT treatment to each line                                                                                                                                                                         |
+| **Currencies**        | Set the document currency. With multi-currency off, only the home currency is available                                                                                                                              |
+| **Classes**           | Assign a class to each line, where the company tracks classes on each line (see [Classes](#classes))                                                                                                                 |
+| **Company details**   | Home currency, whether the company charges VAT, its country, and its date and number formats                                                                                                                         |
 
 ## Publishing
 
@@ -85,6 +85,10 @@ QuickBooks Online keeps suppliers and customers as separate lists, and Otto publ
 ## Attachments
 
 Otto attaches the original document to both bills and supplier credits, up to 20 MB per file, in PDF, JPEG, PNG, GIF, TIFF, DOC, DOCX, XLS, XLSX, or ODS format. He attaches a document in another format, such as a HEIC photo or an HTML email, as the PDF or image Capture made from it.
+
+## Missing receipts
+
+You can import the bank and card transactions still waiting in **For review** and ask the client about the payments you have no paperwork for. You export the list from QuickBooks Online for each account and upload the files on the client's **Missing receipts** tab. Capture doesn't read bank transactions through the connection. See [Importing from QuickBooks Online](/capture/missing-receipts/quickbooks/).
 
 ## Disconnecting and reconnecting
 

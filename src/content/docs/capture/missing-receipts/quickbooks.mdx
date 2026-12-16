@@ -1,0 +1,75 @@
+---
+title: Importing from QuickBooks Online
+description: Export a QuickBooks Online client's For review transactions and upload them to Otto Capture, so you can ask the client about the payments you have no paperwork for
+---
+
+import { Aside, Steps } from "@astrojs/starlight/components";
+import ZoomableImage from "@components/ZoomableImage.astro";
+import missingReceiptsTab from "@assets/capture/missing-receipts/quickbooks/missing-receipts-tab.png";
+import importPreview from "@assets/capture/missing-receipts/quickbooks/import-preview.png";
+
+[Missing receipts](/capture/missing-receipts/) in Otto Capture starts from the **For review** list in QuickBooks Online, which holds the bank and card transactions nobody has categorised or matched yet. You export the list for each account and upload the files together on the client's **Missing receipts** tab. Capture doesn't read bank transactions through the QuickBooks Online connection.
+
+<ZoomableImage
+  src={missingReceiptsTab}
+  alt="The Missing receipts tab for a QuickBooks Online client, with the steps for exporting from QuickBooks and a file picker on the left, and two cards on the right: Stored transactions showing 6, and The client's current list showing 5 with five not answered yet"
+  label="Missing receipts tab"
+/>
+
+## Exporting from QuickBooks Online
+
+<Steps>
+
+1. On the client's **Missing receipts** tab, click **Open Banking in QuickBooks**. It opens the company you last used in QuickBooks Online, so switch company first if that isn't this client.
+
+2. Open a bank or card account's **For review** tab.
+
+3. In the table settings, set **Page size** to **300**. Leave the other settings as they are.
+
+4. Click the **Export to Excel** icon, which downloads a CSV file. Each export holds only the page you're on, so if the list has more pages, export each one.
+
+5. Do the same for the client's other bank and card accounts.
+
+6. Back in Capture, choose all the files at once or drop them on the box, and click **Check files**. Upload them without opening or renaming them: a spreadsheet program can change the dates and amounts, and Capture uses each file's name to suggest its account.
+
+</Steps>
+
+If you can't see **Banking** in QuickBooks Online, check your user role in that company.
+
+<Aside type="caution">
+  Don't tick **Show bank details** in the table settings. It changes the
+  transaction descriptions, so Capture treats transactions you've already
+  imported as new. The client is asked again about payments they've answered,
+  and transactions you excluded come back.
+</Aside>
+
+## Checking the import
+
+Capture checks the files and shows you what it found before anything is stored.
+
+<ZoomableImage
+  src={importPreview}
+  alt="The Check this import screen for a QuickBooks Online client, with the newest transaction, the date range, and the number of transactions to import, then two uploaded files, each with its bank account selected"
+  label="Check this import screen"
+/>
+
+Nothing inside a file says which company or account it came from, so check two things:
+
+- **The files are this client's.** Capture can't tell if they came from another company.
+- **Each file has the right account.** Capture selects the account when the file's name matches one. Choose it yourself where it's blank.
+
+If an account you expected is listed under **Bank accounts with no file**, click **Discard import** and upload the files for every account together. If you upload only the missing one, the other accounts' transactions come off the client's list when you next update it.
+
+Click **Store transactions** to keep them, then [prepare the client's list](/capture/missing-receipts/#preparing-the-clients-list).
+
+## Importing again
+
+Export and upload every account again whenever you want to bring the list up to date. You prepare the list from the newest import only, so include every account each time. Transactions that have left **For review** come off the client's list when you next update it, and so do those from any account you leave out. Answers and exclusions are kept: see [Importing again](/capture/missing-receipts/#importing-again).
+
+<Aside type="tip" title="Related pages">
+
+- [Missing receipts](/capture/missing-receipts/): Prepare the client's list and see their answers
+- [Client missing receipts page](/capture/missing-receipts/client-page/): The page your client answers on, and how to share it
+- [QuickBooks Online](/capture/platforms/quickbooks/): Connecting QuickBooks Online and what Capture syncs from it
+
+</Aside>
