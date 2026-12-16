@@ -154,6 +154,10 @@ export default defineConfig({
                   slug: "capture/missing-receipts/xero",
                 },
                 {
+                  label: "Importing from QuickBooks Online",
+                  slug: "capture/missing-receipts/quickbooks",
+                },
+                {
                   label: "Importing from FreeAgent",
                   slug: "capture/missing-receipts/freeagent",
                 },

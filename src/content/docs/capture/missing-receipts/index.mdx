@@ -10,7 +10,7 @@ import updateListDialog from "@assets/capture/missing-receipts/index/update-list
 import answers from "@assets/capture/missing-receipts/index/answers.png";
 import askAgainConfirm from "@assets/capture/missing-receipts/index/ask-again-confirm.png";
 
-Missing receipts in Otto Capture puts the payments you have questions about on one page, where the client answers each one with a receipt, a note, or both. A note stays with the receipt it relates to, so it's there when you review the document. It's available for clients connected to Xero or FreeAgent.
+Missing receipts in Otto Capture puts the payments you have questions about on one page, where the client answers each one with a receipt, a note, or both. A note stays with the receipt it relates to, so it's there when you review the document. It's available for clients connected to Xero, QuickBooks Online, or FreeAgent.
 
 ## How it works
 
@@ -18,7 +18,7 @@ Missing receipts in Otto Capture puts the payments you have questions about on o
 
 1. An admin turns on the client's missing receipts page, which adds a **Missing receipts** tab to that client.
 
-2. You import the client's unreconciled bank transactions into Capture: from a file you export from Xero, or straight from FreeAgent.
+2. You import the client's unreconciled bank transactions into Capture: from files you export from Xero or QuickBooks Online, or straight from FreeAgent.
 
 3. You prepare the client's list: exclude anything the client doesn't need to explain, and create the list from the rest.
 
@@ -34,16 +34,17 @@ An admin opens the client's settings, goes to **Client submission**, and clicks 
 
 How the transactions reach Capture depends on the client's accounting platform:
 
-| Platform      | How transactions arrive                                                                                                                                                                                |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Xero**      | You export Xero's **Uncoded statement lines** report as a CSV and upload it. See [Importing from Xero](/capture/missing-receipts/xero/)                                                                |
-| **FreeAgent** | You choose a date range and click **Fetch transactions**, and Capture reads the unexplained transactions straight from FreeAgent. See [Importing from FreeAgent](/capture/missing-receipts/freeagent/) |
+| Platform              | How transactions arrive                                                                                                                                                                                |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Xero**              | You export Xero's **Uncoded statement lines** report as a CSV and upload it. See [Importing from Xero](/capture/missing-receipts/xero/)                                                                |
+| **QuickBooks Online** | You export the **For review** list for each bank and card account as CSV files and upload them together. See [Importing from QuickBooks Online](/capture/missing-receipts/quickbooks/)                 |
+| **FreeAgent**         | You choose a date range and click **Fetch transactions**, and Capture reads the unexplained transactions straight from FreeAgent. See [Importing from FreeAgent](/capture/missing-receipts/freeagent/) |
 
-Either way, the client isn't asked about anything until you put it on their list.
+Whichever platform they're on, the client isn't asked about anything until you put it on their list.
 
 ### Importing again
 
-Import again whenever you want to bring the list up to date. Each import replaces the transactions you prepare the list from. A transaction that has dropped out has usually been reconciled, so it comes off the client's list when you next update it. Check the newest import covers the dates you meant to: when you update the list, Capture shows the dates of anything about to come off.
+Import again whenever you want to bring the list up to date. Each import replaces the transactions you prepare the list from. A transaction that has dropped out has usually been dealt with in the accounting platform, so it comes off the client's list when you next update it. Check the newest import covers the dates you meant to: when you update the list, Capture shows the dates of anything about to come off.
 
 Anything you've excluded stays excluded, and anything the client has answered keeps its answer.
 
@@ -53,7 +54,7 @@ Click **Prepare list** to choose what the client is asked about. Every transacti
 
 <ZoomableImage
   src={prepareList}
-  alt="The Prepare the client's list screen, with filters across the top, a table of transactions each marked On the client's list or Excluded, three selected, and a bar offering Exclude 2, 2 shown to your client now and Ask about 1"
+  alt="The Prepare the client's list screen, with a note that the client's list is up to date, filters, a table of transactions each marked On the client's list or Excluded, three selected, and a bar offering Exclude 2, 2 shown to your client now and Ask about 1"
   label="Prepare the client's list screen"
 />
 
@@ -61,7 +62,7 @@ Tick transactions and click **Exclude**, using the filters to find them. When th
 
 <ZoomableImage
   src={updateListDialog}
-  alt="The Update this client's list dialog, saying 11 transactions will be on this client's list and that you've excluded one, above a panel headed What your client will be able to see, with Cancel and Update list buttons"
+  alt="The Update this client's list dialog, saying nine transactions will be on this client's list and that you've excluded three, above a panel headed What your client will be able to see, with Cancel and Update list buttons"
   label="Update list dialog"
 />
 
@@ -107,14 +108,14 @@ Files sent from the client's page are documents like any other, and count toward
 
 ## What Missing receipts does not do
 
-- It doesn't import bank transactions for QuickBooks Online clients.
-- It doesn't import transactions on a schedule. You upload a Xero export, or click **Fetch transactions** for FreeAgent.
+- It doesn't import transactions on a schedule. You upload an export from Xero or QuickBooks Online, or click **Fetch transactions** for FreeAgent.
 - It doesn't reconcile anything or change anything in the client's accounting platform.
 - It doesn't contact the client. You share the link and tell them when there's something to answer.
 
 <Aside type="tip" title="Related pages">
 
 - [Importing from Xero](/capture/missing-receipts/xero/): Export a Xero client's uncoded statement lines and upload them
+- [Importing from QuickBooks Online](/capture/missing-receipts/quickbooks/): Export a QuickBooks Online client's For review transactions and upload them
 - [Importing from FreeAgent](/capture/missing-receipts/freeagent/): Import a FreeAgent client's unexplained transactions
 - [Client missing receipts page](/capture/missing-receipts/client-page/): The page your client answers on, and how to share, rotate, or turn off its link
 - [Reviewing and publishing](/capture/guides/reviewing/): Check the documents clients send before publishing them
