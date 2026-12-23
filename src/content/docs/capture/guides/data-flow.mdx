@@ -110,6 +110,8 @@ Capture reads the client's contacts, accounts or categories, tax rates, currenci
 
 When you publish a bill or purchase credit note, Capture also reads the contact's existing bills or credit notes to [check for a duplicate](/capture/guides/reviewing/#other-copies-of-a-document).
 
+For [auto-publish](/capture/guides/auto-publish/#changes-made-in-your-accounting-platform), Capture reads back bills and purchase credit notes it published, to see whether anyone has changed them since. It does this before publishing a document without review, and when you open the client's **Auto-publish** pages.
+
 Opening the currency converter fetches a published exchange rate for the document's issue date from an external rates service. Only the two currency codes and the date are sent: no client, document, or organisation data.
 
 For [Missing receipts](/capture/missing-receipts/), Capture reads bank transactions differently on each platform:
@@ -120,7 +122,7 @@ For [Missing receipts](/capture/missing-receipts/), Capture reads bank transacti
 
 ## What Capture publishes
 
-When you publish a document, Capture creates a bill, sales invoice, or credit note with its contact, creating the contact first if you added one during review, and attaches the original document where the platform supports it.
+When you publish a document, or auto-publish does, Capture creates a bill, sales invoice, or credit note with its contact, creating the contact first if you added one during review, and attaches the original document where the platform supports it.
 
 ## What Capture does NOT modify
 
