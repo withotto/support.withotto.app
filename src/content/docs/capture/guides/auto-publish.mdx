@@ -58,8 +58,6 @@ Capture checks each document from the contact against the ones you've published 
 - you changed the last document from the contact during review
 - one of the contact's last three documents was [changed in your accounting platform](#changes-made-in-your-accounting-platform), or used tracking categories or classes
 
-Many till receipts have no invoice number, so expect to keep reviewing those.
-
 A held document waits with the rest of your documents, and the review screen says why. Check it and publish it as usual.
 
 <ZoomableImage
@@ -74,8 +72,8 @@ Capture usually finishes its checks within a few minutes of Otto extracting a do
 
 Capture also looks at what happened to a contact's documents after they were published. Before it publishes one without review, it reads the contact's recent documents back from your accounting platform and compares them with what it sent. A change made there counts, whoever made it.
 
-- **One correction:** if one of the contact's last three documents was changed, such as moved to another nominal code, the next is held. It clears once you review and publish one without changes.
-- **Repeated corrections:** if two of the last five documents published without review were changed, deleted, or voided, auto-publish shows as **Waiting** and everything from the contact is held. It starts again after three in a row are published without changes, or when an admin clicks **Resume auto-publish**.
+- **One correction:** if any of the contact's last three documents was changed, such as moved to another nominal code, Capture holds the document it's checking. It holds any others that arrive too, until you review and publish one without changes.
+- **Repeated corrections:** if two of the last five documents published without review were changed, deleted, or voided, auto-publish shows as **Waiting** and Capture holds everything from the contact. It starts publishing again after you review and publish three in a row without changes, or when an admin clicks **Resume auto-publish**.
 
 Admins are notified when Capture finds a correction. A change to a due date or reference doesn't hold anything.
 
@@ -87,11 +85,9 @@ A contact's settings show its last 20 published documents, with what was changed
   label="A contact's record"
 />
 
-## Where documents are published
+## Bill state on Xero
 
-- **Xero:** each contact has its own **Bill state**, so its bills can arrive as **Draft**, **Awaiting approval**, or **Awaiting payment**. It starts as the client's default publish state. Choose **Draft** if you'd like to look over them in Xero.
-- **FreeAgent:** bills go straight into the ledger. FreeAgent needs a due date on every bill credit note, so one that doesn't show a due date is held for you to review.
-- **QuickBooks Online:** bills and supplier credits are recorded straight away. If the company uses bill approval in QuickBooks Online Advanced, [see how that affects them](/capture/platforms/quickbooks/#auto-publish).
+You can choose a **Bill state** for each contact you turn on. All of that contact's bills and purchase credit notes use it, including any held for review, where you can still change it before publishing. Contacts without auto-publish use the client's [default publish state](/capture/getting-started/configuring-clients/#default-publish-state).
 
 ## Seeing what was published
 
