@@ -17,6 +17,7 @@ In the client settings, click **Disconnect**. Capture shows what will be deleted
 - Bills and invoices already published stay in your accounting platform
 - The data synced from the platform (contacts, accounts, tax rates, currencies, and tracking categories or classes) is deleted from Capture
 - The supplier matches Otto has learned for the client are deleted, and reconnecting doesn't bring them back
+- [Auto-publish](/capture/guides/auto-publish/) is turned off for all of the client's contacts, and stays off when you reconnect
 - Otto stops using bills published before you disconnected to suggest coding, and reconnecting doesn't change that
 - Bank transactions you imported for [Missing receipts](/capture/missing-receipts/) are kept, but the client's missing receipts link stops working until you reconnect
 - You can reconnect at any time to sync the data again and resume publishing
@@ -113,6 +114,14 @@ PDF, common image formats (JPEG, PNG, HEIC, HEIF, WebP, TIFF, GIF, BMP, AVIF), O
 
 Each file you upload in Capture, or a client sends by WhatsApp, from the app, or through their submission or missing receipts page, can be up to 25 MB. Otto reads documents of up to 50 pages, so split anything longer into smaller files and upload those. See [Supported file types](/capture/getting-started/#supported-file-types).
 
+### Can Capture publish documents without me reviewing them?
+
+Only for the contacts you choose. An admin turns on auto-publish for a contact, and Capture then publishes its bills and purchase credit notes without review when they pass every check. Auto-publish is off for every contact until then. See [Auto-publish](/capture/guides/auto-publish/).
+
+### Why was a document held for review?
+
+Auto-publish is on for the contact, but something about the document needs checking, such as a line the contact hasn't had before or a total far from its usual range. The review screen says what Capture found. Check the document and publish it as usual. See [What Capture checks](/capture/guides/auto-publish/#what-capture-checks).
+
 ### What if Otto extracts the wrong data?
 
 Otto doesn't always get it right, especially with unfamiliar suppliers. Every field is editable during review, so you can put things straight before publishing.
@@ -173,7 +182,7 @@ Access tokens are encrypted at rest using symmetric encryption with support for 
 
 ### Anyone with a submission link can send documents. Is that safe?
 
-Sending a document is all it allows: there's no way to see anything already in Capture or reach any other client, and nothing reaches your accounting platform until someone in your organisation has reviewed it. Every file is scanned for malware, and there's a limit to stop a link flooding your queue. Treat the link like a key, and rotate it if it leaks.
+Sending a document is all it allows: there's no way to see anything already in Capture or reach any other client. A document sent this way is reviewed like any other, unless it's from a contact you've turned on [auto-publish](/capture/guides/auto-publish/) for and it passes every check. Every file is scanned for malware, and there's a limit to stop a link flooding your queue. Treat the link like a key, and rotate it if it leaks.
 
 ### Who can access my data?
 

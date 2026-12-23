@@ -200,6 +200,11 @@ export default defineConfig({
                   slug: "capture/guides/reviewing",
                 },
                 {
+                  label: "Auto-publish",
+                  slug: "capture/guides/auto-publish",
+                  badge: "New",
+                },
+                {
                   label: "Data flow",
                   slug: "capture/guides/data-flow",
                 },

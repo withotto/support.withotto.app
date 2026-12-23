@@ -68,7 +68,7 @@ To add more clients later, choose **Add a FreeAgent client from your practice** 
 
 ## Permissions
 
-The authorising user needs permission to manage Bills in FreeAgent. Capture uses this access only to read the reference data it needs, check for duplicate bills and purchase credit notes before publishing, create contacts that are not yet in FreeAgent, and publish bills, invoices, and credit notes.
+The authorising user needs permission to manage Bills in FreeAgent. Capture uses this access only to read the reference data it needs, check for duplicate bills and purchase credit notes before publishing, check whether bills and purchase credit notes it published have been changed since, create contacts that are not yet in FreeAgent, and publish bills, invoices, and credit notes.
 
 The one exception is [Missing receipts](#missing-receipts), which reads a client's bank transactions when you ask it to. For a client connected as a single company, that needs **Banking** access or higher. Without it, the fetch is refused, but the client stays connected and Otto carries on publishing. See [Access FreeAgent needs](/capture/missing-receipts/freeagent/#access-freeagent-needs).
 
@@ -94,6 +94,10 @@ When Otto publishes to FreeAgent:
 ### Credit notes
 
 Otto publishes a sales credit note as a FreeAgent credit note, mirroring how he publishes sales invoices, so it carries no attached file. He publishes a purchase credit note as a bill credit note, and attaches the original document as he does for a bill.
+
+### Auto-publish
+
+[Auto-publish](/capture/guides/auto-publish/) holds a bill credit note for review if it doesn't show a due date, because FreeAgent needs one.
 
 ## VAT
 

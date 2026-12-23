@@ -41,7 +41,7 @@ Each client in Capture connects to a single QuickBooks Online company. There's n
 
 ## Permissions
 
-Capture asks for access to the company's accounting data. It uses that access to read the reference data listed below, check for duplicates before publishing, create suppliers, create bills and supplier credits, and attach the original documents to them. It also adds a currency to the company when you choose to add one during review. It doesn't ask to sign you in to Capture with your Intuit account.
+Capture asks for access to the company's accounting data. It uses that access to read the reference data listed below, check for duplicates before publishing, check whether bills and supplier credits it published have been changed since, create suppliers, create bills and supplier credits, and attach the original documents to them. It also adds a currency to the company when you choose to add one during review. It doesn't ask to sign you in to Capture with your Intuit account.
 
 ## Synced data
 
@@ -63,6 +63,12 @@ Otto publishes purchases to QuickBooks Online:
 - **Purchase credit notes:** he creates these as supplier credits, which is the name you'll see in the document type picker for these clients
 
 Capture doesn't publish sales invoices or sales credit notes to QuickBooks Online, so they're marked **Triage failed**. If Otto got the type wrong, change it on the review screen. QuickBooks Online has no publish state to choose.
+
+### Auto-publish
+
+If the company uses bill approval in QuickBooks Online Advanced, bills published by [auto-publish](/capture/guides/auto-publish/) will be in the **Pending approval** state.
+
+If any of a supplier's last three bills or supplier credits used a class, Capture holds new ones for review, because auto-publish doesn't set classes.
 
 ## VAT
 
