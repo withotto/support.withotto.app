@@ -10,5 +10,9 @@ trustPolicyExclude:
   - "@netlify/edge-bundler"
   - "@netlify/serverless-functions-api"
   - "@netlify/zip-it-and-ship-it"
+  # Security backports published by hand, so without the provenance 0.8.6 had.
+  # Both match their public source. Remove once a lockfile refresh has moved
+  # past both versions.
+  - "@whatwg-node/node-fetch@0.8.7 || 0.8.8"
   - chokidar
   - semver
