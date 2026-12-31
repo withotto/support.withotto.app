@@ -12,7 +12,7 @@ Otto Capture connects to QuickBooks® Online so you can publish bills, sales inv
 
 ## Connecting a client
 
-Each client in Capture connects to a single QuickBooks Online company. There's no practice-level connection, so you connect each client's company separately. The person who connects it needs a QuickBooks Online user role that can create bills and sales invoices.
+Each client in Capture connects to a single QuickBooks Online company. There's no practice-level connection, so you connect each client's company separately. The person who connects it needs admin access to the company in QuickBooks Online.
 
 <Steps>
     1. From the **Clients** page in Capture, click **Add client**, then choose **QuickBooks Online**
@@ -70,7 +70,7 @@ QuickBooks Online has no publish state to choose.
 
 ### Sales invoices and sales credit notes
 
-Each line has a product or service instead of a category. Otto suggests one from the line's description. He doesn't learn from earlier sales invoices, as he does with bills. If you add a product in QuickBooks Online, click **Refresh all** on the client's **Accounting platform** tab to bring it into Capture.
+Each line has a product or service instead of a category. Otto suggests one from the line's description. He doesn't learn from earlier sales invoices or sales credit notes, as he does with bills. If you add a product in QuickBooks Online, click **Refresh all** on the client's **Accounting platform** tab to bring it into Capture.
 
 <ZoomableImage
   src={reviewSalesInvoice}
@@ -78,14 +78,14 @@ Each line has a product or service instead of a category. Otto suggests one from
   label="Sales invoice line items"
 />
 
-Capture doesn't ask QuickBooks Online to email the invoice to the customer.
+Capture doesn't ask QuickBooks Online to email the invoice or credit note to the customer.
 
 <Aside type="caution" title="If the client tracks stock">
   Check the quantities on stock items, because QuickBooks Online adjusts stock
   by them. If a line's total doesn't divide into a whole-pence unit price, Otto
   records a quantity of 1 and puts the number in the description: three widgets
-  for £10 becomes 1 × "3 x Widget". Correct the quantity in QuickBooks Online
-  after you publish.
+  for £10 becomes 1 × "3 x Widget". After you publish, correct the quantity in
+  QuickBooks Online and check the line's amount hasn't changed.
 </Aside>
 
 ### Auto-publish
@@ -102,7 +102,7 @@ The VAT recorded in QuickBooks Online matches the figures in Capture. If QuickBo
 
 With multi-currency turned on, you can publish in the document's currency, adding it to the company during review if needed. With it off, convert the amounts to the home currency first (see [Currency and conversion](/capture/guides/reviewing/#currency-and-conversion)).
 
-QuickBooks Online uses the exchange rate from the company's own rate table for the document's issue date. A supplier's or customer's currency can't be changed once it's set, so if it differs from the document's, add them again under a different name.
+QuickBooks Online uses the exchange rate from the company's own rate table for the document's issue date. A supplier's or customer's currency can't be changed once it's set, so if it differs from the document's, add the supplier or customer again under a different name.
 
 ## Classes
 
@@ -114,7 +114,7 @@ QuickBooks Online keeps suppliers and customers as separate lists. Otto publishe
 
 ## Attachments
 
-Otto attaches the original document to everything he publishes, up to 20 MB. QuickBooks Online doesn't accept HEIC, HEIF, WebP, AVIF, BMP, ODT, or HTML files, so for those he attaches the PDF or image Capture made from it.
+Otto attaches the original document to everything he publishes, up to 20 MB. QuickBooks Online doesn't accept HEIC, HEIF, WebP, AVIF, BMP, ODT, or HTML files, so for those he attaches the PDF or image Capture made from them.
 
 ## Missing receipts
 

@@ -16,7 +16,7 @@ After Otto processes a document, it lands in your review queue, unless Capture p
 
 ## The review interface
 
-The review screen shows the original document beside the data Otto extracted: the contact he matched, the header fields, and the line items with their account codes and tax rates. On Xero, it also shows the state the document will be published in.
+The review screen shows the original document beside the data Otto extracted: the contact he matched, the header fields, and the line items with their nominal codes (products or services on QuickBooks Online sales invoices and sales credit notes) and tax rates. On Xero, it also shows the state the document will be published in.
 
 <ZoomableImage
   src={reviewInterface}
@@ -83,7 +83,7 @@ To help catch a mistyped total, the converter shows the market rate for the issu
 
 When you're happy with the data, click **Publish**. Capture checks the document first and lists anything you need to fix. Some checks are only warnings, and you can publish past them.
 
-Capture creates the bill or invoice in your accounting platform, creating its contact first if you added one during review, and attaches the original document. FreeAgent is the exception: its sales invoices and sales credit notes have no attachment field, so they carry no file (see attachments on [Xero](/capture/platforms/xero/#attachments), [FreeAgent](/capture/platforms/freeagent/#attachments) and [QuickBooks Online](/capture/platforms/quickbooks/#attachments)). On Xero, the document is created in the publish state you chose. FreeAgent and QuickBooks Online have no state to set.
+Capture creates the bill, invoice, or credit note in your accounting platform, creating its contact first if you added one during review, and attaches the original document. FreeAgent is the exception: its sales invoices and sales credit notes have no attachment field, so they carry no file (see attachments on [Xero](/capture/platforms/xero/#attachments), [FreeAgent](/capture/platforms/freeagent/#attachments), and [QuickBooks Online](/capture/platforms/quickbooks/#attachments)). On Xero, the document is created in the publish state you chose. FreeAgent and QuickBooks Online have no state to set.
 
 ### Other copies of a document
 
@@ -103,7 +103,7 @@ This is separate from **Duplicate detected**, which catches the same file sent i
 
 ## Handling publish errors
 
-If publishing fails, the document shows **Publish failed** with the error. Most often, an account code or tax rate has changed in the accounting platform since Capture last synced it. Refresh the client's synced data, update the line, then publish again.
+If publishing fails, the document shows **Publish failed** with the error. Most often, a nominal code or tax rate has changed in the accounting platform since Capture last synced it. Refresh the client's synced data, update the line, then publish again.
 
 ## Discarding documents
 
