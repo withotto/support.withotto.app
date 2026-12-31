@@ -33,7 +33,7 @@ Capture's extraction is powered by a third-party LLM, but the reader rarely need
 
 Avoid "our AI", "the AI", "Otto's AI", "the machine learning model", and "Otto Capture's AI" in running prose. Don't split the persona; Otto does the work.
 
-**Security and privacy pages.** A security or privacy page can describe how Otto handles documents, using the wording in "AI providers and data handling" in `.claude/rules/shared/capture-products.md`, for example: "Otto's extraction runs under a zero-data-retention policy, so your documents are not stored by the provider or used to train a model". It names no gateway, provider or model. The gateway is named only in the privacy policy on withotto.app, and the provider and model are named nowhere: they are business sensitive and can change at any time. Otto stays the subject.
+**Security and privacy pages.** A security or privacy page can describe how Otto handles documents, using the wording in "AI providers and data handling" in `.claude/rules/shared/capture-products.md`, for example: "Otto's extraction runs under a zero-data-retention policy, so your documents are not stored by the provider or used to train a model". It may name the gateway and say where it is hosted, as that rule describes, but never the provider that runs the model, or the model itself: they are business sensitive and can change at any time. Other support pages name none of the three. Otto stays the subject.
 
 ## What Capture does and does not do
 
