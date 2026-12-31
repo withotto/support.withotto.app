@@ -101,14 +101,16 @@ Otto publishes a sales credit note as a FreeAgent credit note, mirroring how he 
 
 ## VAT
 
-FreeAgent records a VAT reporting status on each document. Otto supports two:
+FreeAgent records a VAT reporting status on each document. For a VAT-registered client, Capture offers the ones for the **VAT region** in the client's settings:
 
-| Status             | When to use                                      |
-| ------------------ | ------------------------------------------------ |
-| **UK VAT rates**   | The default, for standard UK VAT treatment       |
-| **Reverse charge** | When the document falls under the reverse charge |
+| VAT region           | Statuses                            |
+| -------------------- | ----------------------------------- |
+| **Great Britain**    | UK VAT rates, Reverse charge        |
+| **Northern Ireland** | UK VAT rates, EC Goods, EC Services |
 
-Whether a company accepts a non-default status depends on its own FreeAgent VAT settings, which FreeAgent checks when Otto publishes.
+**UK VAT rates** is the default in both regions. FreeAgent only accepts the others if the company has turned on non-standard VAT rates in its FreeAgent VAT settings.
+
+For a line with no VAT, choose **0%**, **Exempt**, or, on a bill or bill credit note, **Out of Scope** as its tax rate.
 
 ## Currencies
 
