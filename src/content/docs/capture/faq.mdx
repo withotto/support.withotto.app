@@ -14,8 +14,8 @@ In the client settings, click **Disconnect**. Capture shows what will be deleted
 ### What happens to my data if I disconnect?
 
 - Documents already in Capture stay in Capture, whether published or not
-- Bills and invoices already published stay in your accounting platform
-- The data synced from the platform (contacts, accounts, tax rates, currencies, and tracking categories or classes) is deleted from Capture
+- Bills, invoices, and credit notes already published stay in your accounting platform
+- The data synced from the platform (contacts, accounts, tax rates, currencies, tracking categories, classes, products, and services) is deleted from Capture
 - The supplier matches Otto has learned for the client are deleted, and reconnecting doesn't bring them back
 - [Auto-publish](/capture/guides/auto-publish/) is turned off for all of the client's contacts, and stays off when you reconnect
 - Otto stops using bills published before you disconnected to suggest coding, and reconnecting doesn't change that
@@ -36,7 +36,12 @@ Capture can no longer use the connection to the client's organisation. Usually s
 
 ### What data does Capture sync from my accounting platform?
 
-Contacts, account codes or categories, tax rates, currencies, tracking categories (Xero) or classes (QuickBooks Online), and basic organisation details. See [Data flow](/capture/guides/data-flow/) for the full list.
+From every platform, Capture syncs contacts, accounts or categories, tax rates, currencies, and basic organisation details. It also syncs:
+
+- **Xero:** tracking categories
+- **QuickBooks Online:** classes, products, and services
+
+See [What Capture reads](/capture/guides/data-flow/#what-capture-reads) for the full list.
 
 ### How often does data sync?
 
@@ -104,7 +109,7 @@ Most documents are ready within a minute, and nearly all within a few minutes.
 
 ### What document types can Capture process?
 
-Bills and purchase credit notes, and sales invoices and sales credit notes. Otto works out the type himself. On QuickBooks Online, Capture publishes only bills and supplier credits (see [QuickBooks Online](/capture/platforms/quickbooks/#publishing)).
+Bills and purchase credit notes, and sales invoices and sales credit notes. Otto works out the type himself. See [How Capture processes documents](/capture/guides/processing/#1-triage).
 
 ### What file formats are supported?
 
@@ -192,7 +197,7 @@ In Capture, only users in your organisation can access your documents and client
 
 ### A document failed to publish. What should I do?
 
-Check the error message on the document. Most often, an account code or tax rate has changed in the accounting platform since Capture last synced it: refresh the client's synced data, update the line, then publish again. If the client shows **Connection failed**, reconnect it first.
+Check the error message on the document. Most often, a nominal code, tax rate, or product or service has changed in the accounting platform since Capture last synced it: refresh the client's synced data, update the line, then publish again. If the client shows **Connection failed**, reconnect it first.
 
 ### A document is stuck in "Processing"
 
