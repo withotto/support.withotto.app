@@ -83,7 +83,7 @@ To help catch a mistyped total, the converter shows the market rate for the issu
 
 When you're happy with the data, click **Publish**. Capture checks the document first and lists anything you need to fix. Some checks are only warnings, and you can publish past them.
 
-Capture creates the bill or invoice in your accounting platform, creating its contact first if you added one during review, and attaches the original document. Sales invoices keep the file only on Xero, because FreeAgent's have no attachment field (see attachments on [Xero](/capture/platforms/xero/#attachments), [FreeAgent](/capture/platforms/freeagent/#attachments) and [QuickBooks Online](/capture/platforms/quickbooks/#attachments)). On Xero, the document is created in the publish state you chose. FreeAgent and QuickBooks Online have no state to set.
+Capture creates the bill or invoice in your accounting platform, creating its contact first if you added one during review, and attaches the original document. FreeAgent is the exception: its sales invoices and sales credit notes have no attachment field, so they carry no file (see attachments on [Xero](/capture/platforms/xero/#attachments), [FreeAgent](/capture/platforms/freeagent/#attachments) and [QuickBooks Online](/capture/platforms/quickbooks/#attachments)). On Xero, the document is created in the publish state you chose. FreeAgent and QuickBooks Online have no state to set.
 
 ### Other copies of a document
 
@@ -97,7 +97,7 @@ The same document sometimes reaches Capture twice, such as an invoice and a rece
 
 The note doesn't stop you publishing.
 
-When you publish a bill or purchase credit note, Capture also checks the accounting platform for one with the same contact and number. If it finds one, it shows you and asks before publishing. If it can't complete the check, it publishes the document anyway and records that on the document's timeline. It doesn't check sales invoices or sales credit notes.
+When you publish a bill or purchase credit note, Capture also checks the accounting platform for one with the same contact and number. For a sales invoice or sales credit note on QuickBooks Online, it checks for the same number under any customer. It doesn't check sales documents on Xero or FreeAgent. If it finds a match, it shows you and asks before publishing. If it can't complete the check, it usually publishes the document anyway and records that on the document's timeline.
 
 This is separate from **Duplicate detected**, which catches the same file sent in twice before Otto reads it.
 
